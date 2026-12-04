@@ -1258,7 +1258,7 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.6.3"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.15.1"
+    renovate: "npm:45.15.3"
     semantic-release: "npm:26.0.1"
   languageName: unknown
   linkType: soft
@@ -1923,10 +1923,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@one-ini/wasm@npm:0.2.1":
-  version: 0.2.1
-  resolution: "@one-ini/wasm@npm:0.2.1"
-  checksum: 10c0/6bc49c43b757bc53786f655845b3af0676348ca910d07d1adb1b56e174faf9149fb3453f3e3fed02b3de4c400367e597cb58b6b7d3590a52289e97faf99fc37f
+"@one-ini/wasm@npm:0.2.3":
+  version: 0.2.3
+  resolution: "@one-ini/wasm@npm:0.2.3"
+  checksum: 10c0/3ae7cadf3844f91a18f3a1880c58eafbb42d2ae6672ab7eeb9ede36bbe536c2d1c50d9cf851c590e79b4c6c971590426243c162bd0a49830cfc61ecca3d3d900
   languageName: node
   linkType: hard
 
@@ -4560,17 +4560,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:15.1.0":
+"commander@npm:15.1.0, commander@npm:^15.1.0":
   version: 15.1.0
   resolution: "commander@npm:15.1.0"
   checksum: 10c0/dd1013291d3e8779c726313616fa23174abc962182d0894ac73017c55d8b1ffe4a72401d91a1173974050536576896dc5279db07d37f929dbad469a16a12c54e
-  languageName: node
-  linkType: hard
-
-"commander@npm:^14.0.3":
-  version: 14.0.3
-  resolution: "commander@npm:14.0.3"
-  checksum: 10c0/755652564bbf56ff2ff083313912b326450d3f8d8c85f4b71416539c9a05c3c67dbd206821ca72635bf6b160e2afdefcb458e86b317827d5cb333b69ce7f1a24
   languageName: node
   linkType: hard
 
@@ -4796,19 +4789,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:10.0.1":
-  version: 10.0.1
-  resolution: "croner@npm:10.0.1"
-  checksum: 10c0/b1a022f8c786b19799e662e0f11686937e97133e386efa2859e316ba64b7a9c2ecd0d1500cdbe3157625ff7e9af8584c7d6e41c9a17db892c731f83be464bc92
+"croner@npm:11.0.1":
+  version: 11.0.1
+  resolution: "croner@npm:11.0.1"
+  checksum: 10c0/566ff886955b5c9ce0f2fc6450e809bc1ba47d8b8c6ffc96b5a03edbcb7c7ed788ff824d28975204dba54994d62922de7b940f6fe19c5a3b048d131d475080fa
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.50.0":
-  version: 3.50.0
-  resolution: "cronstrue@npm:3.50.0"
+"cronstrue@npm:3.51.0":
+  version: 3.51.0
+  resolution: "cronstrue@npm:3.51.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10c0/e51daadb742941777e5e7f6836a662efbffe687fdeb4cc3e3e9599ec76595ca79aa962e439ecacf30a0aadc19e80048c0bd042a97b526bb375251fc0762d7963
+  checksum: 10c0/08c36c771443dc405a5e221f82534fe3849f757a1437f2ab948196321caafbc32765893922e8ba3ac4c0d9d96d319df72ee4c7b438ee5ed26f57689cfc1ff639
   languageName: node
   linkType: hard
 
@@ -5192,17 +5185,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"editorconfig@npm:3.0.2":
-  version: 3.0.2
-  resolution: "editorconfig@npm:3.0.2"
+"editorconfig@npm:4.0.1":
+  version: 4.0.1
+  resolution: "editorconfig@npm:4.0.1"
   dependencies:
-    "@one-ini/wasm": "npm:0.2.1"
-    commander: "npm:^14.0.3"
-    minimatch: "npm:~10.2.4"
-    semver: "npm:^7.7.4"
+    "@one-ini/wasm": "npm:0.2.3"
+    commander: "npm:^15.1.0"
+    minimatch: "npm:~11.0.5"
+    semver: "npm:^7.8.6"
   bin:
     editorconfig: bin/editorconfig
-  checksum: 10c0/22b4594adc4e5832c88c0926adb1dcd289351edb9c2b0bd68ecf56ad107bf3741ab407aa44999e503889d62e38519d42ca38aae183e4ffc0b5fd94cebdd73d08
+  checksum: 10c0/30e1f6f0972df16808c9d74bdf707ef466f35ce558347bbc26b6a578d3974d1f7ba10272b427a94decd429da540e419078242578dcffa4555211ac147038de6f
   languageName: node
   linkType: hard
 
@@ -5220,7 +5213,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"emoji-regex@npm:10.6.0, emoji-regex@npm:^10.3.0":
+"emoji-regex@npm:11.0.0":
+  version: 11.0.0
+  resolution: "emoji-regex@npm:11.0.0"
+  checksum: 10c0/b8acc7af7a892df0a2753540e65fecb02b704873712b5e4a395613a5ef01f6ba695a772c75c2c056d08576c2a0f86bf2cd27c2903d184878a92bd96235dba3e4
+  languageName: node
+  linkType: hard
+
+"emoji-regex@npm:^10.3.0":
   version: 10.6.0
   resolution: "emoji-regex@npm:10.6.0"
   checksum: 10c0/1e4aa097bb007301c3b4b1913879ae27327fdc48e93eeefefe3b87e495eb33c5af155300be951b4349ff6ac084f4403dc9eff970acba7c1c572d89396a9a32d7
@@ -5840,13 +5840,6 @@ __metadata:
   version: 2.0.3
   resolution: "esutils@npm:2.0.3"
   checksum: 10c0/9a2fe69a41bfdade834ba7c42de4723c97ec776e40656919c62cbd13607c45e127a003f05f724a1ea55e5029a4cf2de444b13009f2af71271e42d93a637137c7
-  languageName: node
-  linkType: hard
-
-"eventemitter3@npm:^5.0.4":
-  version: 5.0.4
-  resolution: "eventemitter3@npm:5.0.4"
-  checksum: 10c0/575b8cac8d709e1473da46f8f15ef311b57ff7609445a7c71af5cd42598583eee6f098fa7a593e30f27e94b8865642baa0689e8fa97c016f742abdb3b1bf6d9a
   languageName: node
   linkType: hard
 
@@ -8970,7 +8963,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.9, minimatch@npm:^11.0.5":
+"minimatch@npm:11.0.9":
   version: 11.0.9
   resolution: "minimatch@npm:11.0.9"
   dependencies:
@@ -8989,12 +8982,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^10.0.3, minimatch@npm:^10.1.1, minimatch@npm:^10.2.2, minimatch@npm:^10.2.5, minimatch@npm:^10.2.6, minimatch@npm:~10.2.4":
+"minimatch@npm:^10.0.3, minimatch@npm:^10.1.1, minimatch@npm:^10.2.2, minimatch@npm:^10.2.5, minimatch@npm:^10.2.6":
   version: 10.2.6
   resolution: "minimatch@npm:10.2.6"
   dependencies:
     brace-expansion: "npm:^5.0.8"
   checksum: 10c0/4559a836243b98bd4d17ea9f7edae698717c76399eea7be374f3737f33164e4907f19e9726891ddeb122f750a5a7fa80d2ac43e851d6e5984dc4ff42ec127d3a
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.5, minimatch@npm:~11.0.5":
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
@@ -10055,13 +10058,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-queue@npm:9.3.5":
-  version: 9.3.5
-  resolution: "p-queue@npm:9.3.5"
-  dependencies:
-    eventemitter3: "npm:^5.0.4"
-    p-timeout: "npm:^7.0.0"
-  checksum: 10c0/44652095edcf36e44bafda8fd6bb6be2d96e1fc05982f0f26afd768e0b07e228dc206b07b3c303771494cecfd28e5797f8e8771c9d5db280561e031fbfcb57a5
+"p-queue@npm:10.0.0":
+  version: 10.0.0
+  resolution: "p-queue@npm:10.0.0"
+  checksum: 10c0/a46466547fa5fc684adaf611e92b769706eda6d51d72254fad2bd337054f4c910a1088567720b7af05efbe0888d7cf74ddd82e667fe7a55fdb6dc41de192a3c0
   languageName: node
   linkType: hard
 
@@ -10083,13 +10083,6 @@ __metadata:
   version: 6.1.4
   resolution: "p-timeout@npm:6.1.4"
   checksum: 10c0/019edad1c649ab07552aa456e40ce7575c4b8ae863191477f02ac8d283ac8c66cedef0ca93422735130477a051dfe952ba717641673fd3599befdd13f63bcc33
-  languageName: node
-  linkType: hard
-
-"p-timeout@npm:^7.0.0":
-  version: 7.0.2
-  resolution: "p-timeout@npm:7.0.2"
-  checksum: 10c0/26595bbda27361a15231a82d8d3ef4f277bb3e9647aaa4a554b90012d03d22aaf28165b60afffe9425fb1326bd40b93f145d76eb23adb6b76d07d5f5d4c7964a
   languageName: node
   linkType: hard
 
@@ -10904,9 +10897,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.15.1":
-  version: 45.15.1
-  resolution: "renovate@npm:45.15.1"
+"renovate@npm:45.15.3":
+  version: 45.15.3
+  resolution: "renovate@npm:45.15.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -10961,15 +10954,15 @@ __metadata:
     clean-git-ref: "npm:2.0.1"
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
-    croner: "npm:10.0.1"
-    cronstrue: "npm:3.50.0"
+    croner: "npm:11.0.1"
+    cronstrue: "npm:3.51.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
     diff: "npm:9.0.0"
-    editorconfig: "npm:3.0.2"
+    editorconfig: "npm:4.0.1"
     email-addresses: "npm:5.0.0"
-    emoji-regex: "npm:10.6.0"
+    emoji-regex: "npm:11.0.0"
     emojibase: "npm:17.0.0"
     emojibase-regex: "npm:17.0.0"
     execa: "npm:10.2.1"
@@ -11003,7 +10996,7 @@ __metadata:
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.1"
-    p-queue: "npm:9.3.5"
+    p-queue: "npm:10.0.0"
     p-throttle: "npm:8.1.1"
     parse-link-header: "npm:2.0.0"
     prettier: "npm:3.10.1"
@@ -11040,7 +11033,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/da9ce2a2451cd348cbffb270355c774d3fe56add69a41654922a42e42d5606a9e3fed94444958c7442e24deeaa48434edfff45a3902f68e55c541d5fa7959af2
+  checksum: 10c0/309cc6fdda30f91714605cdf97d675a1d437ab564cdafb862d013c522a72771e2f68cc07f0792baa549d0ec74f36712359254f5bb7d02c778840c9aa6b1dfd4b
   languageName: node
   linkType: hard
 
@@ -11329,7 +11322,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:7.8.6, semver@npm:^7.0.0, semver@npm:^7.1.1, semver@npm:^7.1.2, semver@npm:^7.3.2, semver@npm:^7.3.5, semver@npm:^7.3.7, semver@npm:^7.5.2, semver@npm:^7.5.3, semver@npm:^7.6.0, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.7.4, semver@npm:^7.8.5, semver@npm:^7.8.6":
+"semver@npm:7.8.6, semver@npm:^7.0.0, semver@npm:^7.1.1, semver@npm:^7.1.2, semver@npm:^7.3.2, semver@npm:^7.3.5, semver@npm:^7.3.7, semver@npm:^7.5.2, semver@npm:^7.5.3, semver@npm:^7.6.0, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.5, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:

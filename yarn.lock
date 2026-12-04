@@ -1258,7 +1258,7 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.6.3"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.12.1"
+    renovate: "npm:45.14.1"
     semantic-release: "npm:26.0.1"
   languageName: unknown
   linkType: soft
@@ -10904,9 +10904,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.12.1":
-  version: 45.12.1
-  resolution: "renovate@npm:45.12.1"
+"renovate@npm:45.14.1":
+  version: 45.14.1
+  resolution: "renovate@npm:45.14.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -11040,7 +11040,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/5ab97c192aa85350159b17f3c158b65334f900c4c74f97ce0d4a2de7837622ff116bc41ee849a9ad07b8d94aa19884954c4fa056699c8ecb9fd855af3e6040cf
+  checksum: 10c0/88e73f0448ce4c014a90bda1711c44b1d689b9fe7ea9f543568a2b01daf0c3a742a6b8a93bb64b3d67682a0717bed2b3fbe3de0adc1dba303d4e36abc2490689
   languageName: node
   linkType: hard
 

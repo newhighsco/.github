@@ -1,3 +1,15 @@
+## [1.2.160](https://github.com/newhighsco/.github/compare/v1.2.159...v1.2.160) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency renovate to v45.39.2 ([#2815](https://github.com/newhighsco/.github/issues/2815)) ([babd8fa](https://github.com/newhighsco/.github/commit/babd8fa71e90c5d30f48472adde358e1caa9383b))
+* **deps:** update dependency renovate to v45.40.3 ([#2817](https://github.com/newhighsco/.github/issues/2817)) ([3a140d2](https://github.com/newhighsco/.github/commit/3a140d2cb729ae10299fa011760c9c80459e1fa8))
+* **deps:** update dependency renovate to v45.41.3 ([#2818](https://github.com/newhighsco/.github/issues/2818)) ([d6d47bc](https://github.com/newhighsco/.github/commit/d6d47bc72fbc26762937896c6bcc269a06ec4b8b))
+* **deps:** update dependency renovate to v45.43.2 ([#2819](https://github.com/newhighsco/.github/issues/2819)) ([bad424b](https://github.com/newhighsco/.github/commit/bad424b29b20ea571a91feddce1cbb08d4eca8e9))
+* **deps:** update dependency renovate to v45.43.4 ([#2821](https://github.com/newhighsco/.github/issues/2821)) ([e3d9bca](https://github.com/newhighsco/.github/commit/e3d9bca2b55b2eb6ba5ce49de52e38444f7ed916))
+* **deps:** update dependency renovate to v45.43.5 ([#2822](https://github.com/newhighsco/.github/issues/2822)) ([0c102f1](https://github.com/newhighsco/.github/commit/0c102f19f3c4889014da4c9d3d433eebc955e312))
+* **deps:** update dependency renovate to v45.43.8 ([#2823](https://github.com/newhighsco/.github/issues/2823)) ([2300d55](https://github.com/newhighsco/.github/commit/2300d5593ed60b1df3fc977c652777731a34341f))
+
 ## [1.2.159](https://github.com/newhighsco/.github/compare/v1.2.158...v1.2.159) (2026-12-16)
 
 ### Bug Fixes

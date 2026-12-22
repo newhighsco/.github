@@ -1,5 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "dependencyDashboard": { "pinned": true },
+  "description": "New High Score shared preset for Renovate",
   "extends": [
     "config:recommended",
     "helpers:pinGitHubActionDigestsToSemver",
@@ -35,12 +37,7 @@
       "extends": ["monorepo:nextjs"],
       "groupName": "nextjs packages",
       "groupSlug": "nextjs",
-      "matchPackageNames": ["/^next/"]
-    },
-    {
-      "extends": ["monorepo:react"],
-      "groupName": "react monorepo",
-      "matchSourceUrls": ["https://github.com/react/react"]
+      "matchPackageNames": ["/^@next/", "/^next/"]
     },
     {
       "description": "Pin `typescript` to v6 as update is not compatible with `typescript-eslint`",

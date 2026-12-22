@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/newhighsco/.github/compare/v1.2.167...v1.3.0) (2026-12-22)
+
+### Features
+
+* **renovate:** re-enable lock file maintenance ([fcede42](https://github.com/newhighsco/.github/commit/fcede4213052be327326842839e8bf8d4db993af))
+
 ## [1.2.167](https://github.com/newhighsco/.github/compare/v1.2.166...v1.2.167) (2026-12-22)
 
 ### Bug Fixes

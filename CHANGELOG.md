@@ -1,3 +1,9 @@
+## [1.2.167](https://github.com/newhighsco/.github/compare/v1.2.166...v1.2.167) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency renovate to v45.48.0 ([#2832](https://github.com/newhighsco/.github/issues/2832)) ([ff1cd18](https://github.com/newhighsco/.github/commit/ff1cd18886322827118c208c2a4a08d3eb5a1efa))
+
 ## [1.2.166](https://github.com/newhighsco/.github/compare/v1.2.165...v1.2.166) (2026-12-22)
 
 ### Bug Fixes

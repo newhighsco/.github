@@ -1,3 +1,9 @@
+## [1.3.7](https://github.com/newhighsco/.github/compare/v1.3.6...v1.3.7) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update dependency renovate to v45.51.0 ([#2839](https://github.com/newhighsco/.github/issues/2839)) ([3374ba0](https://github.com/newhighsco/.github/commit/3374ba0f2b59a5faae09c85dbb744ea420a14f32))
+
 ## [1.3.6](https://github.com/newhighsco/.github/compare/v1.3.5...v1.3.6) (2026-12-24)
 
 ### Bug Fixes

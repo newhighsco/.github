@@ -1234,7 +1234,7 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.7.1"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.60.2"
+    renovate: "npm:45.60.3"
     semantic-release: "npm:26.0.3"
   languageName: unknown
   linkType: soft
@@ -2296,15 +2296,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/good-enough-parser@npm:4.0.4":
-  version: 4.0.4
-  resolution: "@renovatebot/good-enough-parser@npm:4.0.4"
+"@renovatebot/good-enough-parser@npm:4.0.5":
+  version: 4.0.5
+  resolution: "@renovatebot/good-enough-parser@npm:4.0.5"
   dependencies:
-    "@thi.ng/zipper": "npm:2.1.183"
+    "@thi.ng/zipper": "npm:2.1.184"
     "@types/moo": "npm:0.5.10"
     klona: "npm:2.0.6"
     moo: "npm:0.5.3"
-  checksum: 10c0/8ed49ff8c9537d32f646cdd1db002c01b2348e8f77bb0ca3918f9bf9ccdb649e864b7c8a1bfd09a999aef3303328e2cfdc879551ede4e50f7819d05d49357520
+  checksum: 10c0/3e4e1ec37b50f91d0d646c1c8d0d6a88353693d014de1f8a80866b1413275a4240e5045ececb47eb789e5d3e02cc599dfa034704b70813b4d6f34d6722d17a31
   languageName: node
   linkType: hard
 
@@ -2713,7 +2713,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/arrays@npm:^2.14.28":
+"@thi.ng/arrays@npm:^2.14.29":
   version: 2.14.29
   resolution: "@thi.ng/arrays@npm:2.14.29"
   dependencies:
@@ -2727,7 +2727,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.11.3, @thi.ng/checks@npm:^3.11.4":
+"@thi.ng/checks@npm:^3.11.4":
   version: 3.11.4
   resolution: "@thi.ng/checks@npm:3.11.4"
   checksum: 10c0/6eb0978d586aa98605b6e22c83c6ae203acb65297f0b74390e03b899fca3b68afd892a52e5dbacda3c13938310e214fbab1d887c9f953ea64c6a54b709be80c2
@@ -2750,7 +2750,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.19, @thi.ng/errors@npm:^2.6.20":
+"@thi.ng/errors@npm:^2.6.20":
   version: 2.6.20
   resolution: "@thi.ng/errors@npm:2.6.20"
   checksum: 10c0/06295f8a5533dac6f692ec354eb1d87cbee273816dedc98f07738a9e36978d1d7e8d3db7f85839ae32464a656418c6a1e684b6921f30eede6225ea966f59ce40
@@ -2767,15 +2767,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/zipper@npm:2.1.183":
-  version: 2.1.183
-  resolution: "@thi.ng/zipper@npm:2.1.183"
+"@thi.ng/zipper@npm:2.1.184":
+  version: 2.1.184
+  resolution: "@thi.ng/zipper@npm:2.1.184"
   dependencies:
     "@thi.ng/api": "npm:^8.12.29"
-    "@thi.ng/arrays": "npm:^2.14.28"
-    "@thi.ng/checks": "npm:^3.11.3"
-    "@thi.ng/errors": "npm:^2.6.19"
-  checksum: 10c0/ce6b061ba071c2a5b54be83d09cced460592760b72eb28e79977535640de49090cc93a68c1f14254742f8d0ffc6e2a8d3b6767465a4792d02dcbbb0e26109029
+    "@thi.ng/arrays": "npm:^2.14.29"
+    "@thi.ng/checks": "npm:^3.11.4"
+    "@thi.ng/errors": "npm:^2.6.20"
+  checksum: 10c0/4c6561666b0fc5c9886be5df5c545de76b6ff59deeda1a1c6a85a0d2b864df63141f8c30ded03eff246566ea0908b2f6f641f9f56c29446faacacab00f4b747e
   languageName: node
   linkType: hard
 
@@ -9769,9 +9769,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.60.2":
-  version: 45.60.2
-  resolution: "renovate@npm:45.60.2"
+"renovate@npm:45.60.3":
+  version: 45.60.3
+  resolution: "renovate@npm:45.60.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -9806,7 +9806,7 @@ __metadata:
     "@redis/client": "npm:6.4.0"
     "@renovatebot/base-image": "npm:14.27.4"
     "@renovatebot/detect-tools": "npm:5.0.0"
-    "@renovatebot/good-enough-parser": "npm:4.0.4"
+    "@renovatebot/good-enough-parser": "npm:4.0.5"
     "@renovatebot/osv-offline": "npm:4.5.13"
     "@renovatebot/pep440": "npm:6.0.1"
     "@renovatebot/pgp": "npm:2.0.7"
@@ -9905,7 +9905,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/9ed412f0baf0c3174a7bb4e9cf9c6da65e130fe5d7b4b2a0183725c96f713f1824b0eb7017fd74f2c86b1d1c287d2494273fb2134560bb15e643d727cf85c341
+  checksum: 10c0/46f86cd7a68cedf05cb21e2ef23a6bc0ca926dca6d3904d5b43e5dc9336f83b7618a331da7291bdfaa2085e387ffaacbba232efc244908473d41097de5b60890
   languageName: node
   linkType: hard
 
